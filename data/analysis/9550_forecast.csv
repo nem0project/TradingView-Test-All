@@ -2,7 +2,7 @@ phase,session_offset,day_in_cycle,forecast_probability,expected_relative_volume,
 future_forecast,1,3,0.3176809411466058,1.0172673779672987,طبيعي,High
 future_forecast,2,4,0.5164576372204509,1.0160838384738822,مرتفع,Medium
 future_forecast,3,5,0.5737473281162374,0.9987225581684686,مرتفع,Medium
-future_forecast,4,6,0.49870895064902937,0.8160074121851839,طبيعي,Medium
+future_forecast,4,6,0.4987089506490293,0.8160074121851839,طبيعي,Medium
 future_forecast,5,7,0.2859385881805383,0.9849031357925073,طبيعي,Medium
 future_forecast,6,8,0.4023098113784234,0.2403781036173816,طبيعي,Low
 future_forecast,7,9,0.4359293221324617,1.179422038769252,طبيعي,Low
