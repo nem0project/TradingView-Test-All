@@ -302,10 +302,10 @@ symbol,name,market,status,last_updated
 9550,Sure Global Technology Company,TASI,active,2026-12-16
 9551,Knowledge Tower Trading Co.,TASI,active,2026-12-16
 9552,Saudi Top for Trading Company,TASI,active,2026-12-16
-9553,Molan Steel Company,TASI,inactive,2026-12-14
+9553,Molan Steel Company,TASI,active,2026-12-16
 9555,Leen Alkhair Trading Co,TASI,active,2026-12-16
 9557,Edarat Communication and Information Technology Co.,TASI,active,2026-12-16
-9558,Alqemam for Computer Systems Co.,TASI,inactive,2026-12-02
+9558,Alqemam for Computer Systems Co.,TASI,active,2026-12-16
 9559,Balady Poultry Trading Co.,TASI,active,2026-12-16
 9560,WAJA company,TASI,active,2026-12-16
 9561,Knowledge Net Company,TASI,active,2026-12-16
@@ -321,13 +321,13 @@ symbol,name,market,status,last_updated
 9571,Munawla Cargo Company,TASI,active,2026-12-16
 9572,Al Razi Medical Company,TASI,active,2026-12-16
 9574,Professional Medical Expertise Co.,TASI,active,2026-12-16
-9575,Marble Design Company,TASI,inactive,2026-12-06
+9575,Marble Design Company,TASI,active,2026-12-16
 9576,Paper Home Company,TASI,active,2026-12-16
 9577,DAR ALMARKABAH For Renting Cars Company,TASI,active,2026-12-16
 9578,Atlas Elevators General Trading and Contracting Company,TASI,active,2026-12-16
 9579,Rimath Hospitality Company,TASI,active,2026-12-16
 9580,Al Rashid Industrial Co,TASI,active,2026-12-16
-9581,Clean life company,TASI,active,2026-12-16
+9581,Clean life company,TASI,inactive,2026-12-16
 9583,United Mining Industries Company,TASI,inactive,2026-12-02
 9584,Riyal Investment and Development Company,TASI,inactive,2026-12-06
 9585,Mulkia Investment Company,TASI,active,2026-12-16
@@ -350,7 +350,7 @@ symbol,name,market,status,last_updated
 9603,Horizon Educational Company,TASI,active,2026-12-16
 9604,Miral Dental Clinics Co.,TASI,active,2026-12-16
 9605,Neft Alsharq Co. for Chemical Industries,TASI,active,2026-12-16
-9606,Altharwah Albashariyyah Co.,TASI,active,2026-12-16
+9606,Altharwah Albashariyyah Co.,TASI,inactive,2026-12-16
 9607,ASG Plastic Factory Company,TASI,active,2026-12-16
 9608,Al Ashghal Almoysra Company,TASI,active,2026-12-16
 9609,Naas Petrol Factory Company,TASI,active,2026-12-16
@@ -368,7 +368,7 @@ symbol,name,market,status,last_updated
 9622,Shmoh Almadi Co.,TASI,active,2026-12-16
 9623,Albattal Factory for Chemical Industries Co.,TASI,inactive,2026-12-14
 9624,Alshehili Company for metal industries,TASI,active,2026-12-16
-9625,Itmam Consultancy Co.,TASI,inactive,2026-12-14
+9625,Itmam Consultancy Co.,TASI,active,2026-12-16
 9626,Basma Adeem Medical Co.,TASI,active,2026-12-16
 9627,Twareat Medical Care Co.,TASI,active,2026-12-16
 9628,Lamasat Company Limited,TASI,active,2026-12-16
@@ -391,5 +391,5 @@ symbol,name,market,status,last_updated
 9649,Jamjoom Fashion Trading Co.,TASI,active,2026-12-16
 9650,Sahat Almajd Trading Co.,TASI,active,2026-12-16
 9651,Abdulaziz Altwijri Trading Co.,TASI,active,2026-12-16
-9653,Khaled Dhafer & Bros for Logistic Services Co.,TASI,active,2026-12-16
+9653,Khaled Dhafer & Bros for Logistic Services Co.,TASI,inactive,2026-12-16
 9655,MSGA Investment Company,TASI,active,2026-12-16
