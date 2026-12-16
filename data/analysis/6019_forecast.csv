@@ -1,11 +1,11 @@
 phase,session_offset,day_in_cycle,forecast_probability,expected_relative_volume,high_liquidity_probability_label,confidence_level
 future_forecast,1,7,0.112168294163242,1.5965723732076895,طبيعي,High
 future_forecast,2,8,0.06174808918449448,1.074414062254458,طبيعي,Medium
-future_forecast,3,9,0.05421484558305729,1.275264063365285,طبيعي,Medium
+future_forecast,3,9,0.05421484558305723,1.275264063365285,طبيعي,Medium
 future_forecast,4,10,0.04788289466017233,0.9436273777373856,طبيعي,Medium
 future_forecast,5,11,0.018703557604318986,0.7619426979743512,طبيعي,Medium
 future_forecast,6,12,0.03359536647713141,0.7596829164982488,طبيعي,Low
 future_forecast,7,13,0.04113822912724292,0.916245321684405,طبيعي,Low
-future_forecast,8,14,0.02172685461228032,0.6261145140618644,طبيعي,Low
+future_forecast,8,14,0.02172685461228031,0.6261145140618644,طبيعي,Low
 future_forecast,9,15,0.04260953932520949,1.1573927669876864,طبيعي,Low
 future_forecast,10,1,0.03261518005038768,0.7404882685759457,طبيعي,Low
