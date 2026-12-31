@@ -16,4 +16,4 @@ Cycle,HighestLiquidityDay,SecondHighestDay,ThirdHighestDay,valid
 15,1.0,3.0,4.0,True
 16,9.0,14.0,1.0,True
 17,2.0,7.0,6.0,True
-18,,,,False
+18,3.0,2.0,1.0,True
